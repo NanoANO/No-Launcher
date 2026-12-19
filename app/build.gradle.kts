@@ -9,7 +9,7 @@ android {
 
     defaultConfig {
         applicationId = "dev.z4z0.nolauncher"
-        minSdk = 26
+        minSdk = 30
         targetSdk = 34
     }
     compileOptions {
